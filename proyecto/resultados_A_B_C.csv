@@ -1,0 +1,7 @@
+indicador,A_actual_200s,B_webster_160s,C_propuesto,cambio_C_vs_A_%,cambio_C_vs_B_%
+Espera media por vehículo (s),77.66,75.07,66.99,-13.7,-10.8
+Espera media en hora punta 7-9 h (s),83.11,86.95,79.82,-4.0,-8.2
+Pérdida de tiempo media (s),104.82,101.39,91.14,-13.0,-10.1
+Tiempo de viaje medio (s),151.91,147.91,137.65,-9.4,-6.9
+Paradas por vehículo,2.32,2.05,1.82,-21.4,-11.3
+Vehículos que completaron el viaje,18685.8,20454.9,20518.9,9.8,0.3

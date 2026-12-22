@@ -1,0 +1,12 @@
+<configuration>
+  <input>
+    <net-file value="../red/red_cruce.net.xml.gz"/>
+    <route-files value="demanda.rou.xml"/>
+    <additional-files value="detectores.det.xml,semaforo_actual_200s.add.xml"/>
+  </input>
+  <processing>
+    <time-to-teleport value="300"/>
+    <ignore-route-errors value="true"/>
+  </processing>
+  <report><no-step-log value="true"/><no-warnings value="true"/></report>
+</configuration>

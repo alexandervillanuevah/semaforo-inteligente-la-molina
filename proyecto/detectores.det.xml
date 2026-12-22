@@ -1,0 +1,30 @@
+<additional>
+  <inductionLoop id="e1_437647283#2_0" lane="437647283#2_0" pos="21.8" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437647283#2_0" lane="437647283#2_0" pos="0.0" endPos="51.3" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437647283#2_1" lane="437647283#2_1" pos="21.8" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437647283#2_1" lane="437647283#2_1" pos="0.0" endPos="51.3" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437647283#2_2" lane="437647283#2_2" pos="21.8" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437647283#2_2" lane="437647283#2_2" pos="0.0" endPos="51.3" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437647283#2_3" lane="437647283#2_3" pos="21.8" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437647283#2_3" lane="437647283#2_3" pos="0.0" endPos="51.3" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437647283#2_4" lane="437647283#2_4" pos="21.8" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437647283#2_4" lane="437647283#2_4" pos="0.0" endPos="51.3" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_279893873#0_0" lane="279893873#0_0" pos="59.6" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_279893873#0_0" lane="279893873#0_0" pos="0.0" endPos="89.1" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_279893873#0_1" lane="279893873#0_1" pos="59.6" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_279893873#0_1" lane="279893873#0_1" pos="0.0" endPos="89.1" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_279893873#0_2" lane="279893873#0_2" pos="59.6" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_279893873#0_2" lane="279893873#0_2" pos="0.0" endPos="89.1" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_334367792#0_0" lane="334367792#0_0" pos="286.1" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_334367792#0_0" lane="334367792#0_0" pos="166.1" endPos="315.6" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_334367792#0_1" lane="334367792#0_1" pos="286.1" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_334367792#0_1" lane="334367792#0_1" pos="166.1" endPos="315.6" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_334367792#0_2" lane="334367792#0_2" pos="286.1" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_334367792#0_2" lane="334367792#0_2" pos="166.1" endPos="315.6" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437648816#3_0" lane="437648816#3_0" pos="19.9" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437648816#3_0" lane="437648816#3_0" pos="0.0" endPos="49.4" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437648816#3_1" lane="437648816#3_1" pos="19.9" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437648816#3_1" lane="437648816#3_1" pos="0.0" endPos="49.4" period="600" file="salidas/cola_e2.xml"/>
+  <inductionLoop id="e1_437648816#3_2" lane="437648816#3_2" pos="19.9" period="600" file="salidas/conteo_e1.xml"/>
+  <laneAreaDetector id="e2_437648816#3_2" lane="437648816#3_2" pos="0.0" endPos="49.4" period="600" file="salidas/cola_e2.xml"/>
+</additional>

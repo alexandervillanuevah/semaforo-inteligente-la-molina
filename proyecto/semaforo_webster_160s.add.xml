@@ -1,0 +1,13 @@
+<additional>
+  <tlLogic id="cluster_3285002712_4067106163_4067106164_4067106165_#7more" type="static" programID="webster_160s" offset="0">
+    <phase duration="61" state="GGGGggrrrrrrrrGGGGggrrrrrrGG"/>  <!-- JP -->
+    <phase duration="3" state="yyyyyyrrrrrrrryyyyyyrrrrrrrr"/>  <!-- JP_ambar -->
+    <phase duration="3" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>  <!-- todo_rojo -->
+    <phase duration="48" state="rrrrrrGGGGGGGGrrrrrrrrrrrrrr"/>  <!-- S_solo -->
+    <phase duration="3" state="rrrrrryyyyyyyyrrrrrrrrrrrrrr"/>  <!-- S_ambar -->
+    <phase duration="3" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>  <!-- todo_rojo -->
+    <phase duration="32" state="rrrrrrrrrrrrrrrrrrrrGGGGGGrr"/>  <!-- N_solo -->
+    <phase duration="3" state="rrrrrrrrrrrrrrrrrrrryyyyyyrr"/>  <!-- Nsolo_ambar -->
+    <phase duration="4" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>  <!-- todo_rojo -->
+  </tlLogic>
+</additional>

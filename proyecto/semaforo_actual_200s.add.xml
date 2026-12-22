@@ -1,0 +1,12 @@
+<additional>
+  <tlLogic id="cluster_3285002712_4067106163_4067106164_4067106165_#7more" type="static" programID="actual_200s" offset="0">
+    <phase duration="100" state="GGGGggrrrrrrrrGGGGggrrrrrrGG"/>  <!-- JP -->
+    <phase duration="3" state="yyyyyyrrrrrrrryyyyyyrrrrrrrr"/>  <!-- JP_ambar -->
+    <phase duration="21" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>  <!-- todo_rojo -->
+    <phase duration="42" state="rrrrrrGGGGggggrrrrrrGGGGrrrr"/>  <!-- LM_ambos -->
+    <phase duration="3" state="rrrrrrGGGGggggrrrrrryyyyrrrr"/>  <!-- N_ambar -->
+    <phase duration="26" state="rrrrrrGGGGGGGGrrrrrrrrrrrrrr"/>  <!-- S_solo -->
+    <phase duration="3" state="rrrrrryyyyyyyyrrrrrrrrrrrrrr"/>  <!-- S_ambar -->
+    <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>  <!-- todo_rojo -->
+  </tlLogic>
+</additional>
